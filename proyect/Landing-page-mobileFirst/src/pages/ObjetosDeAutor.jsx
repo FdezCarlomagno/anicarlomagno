@@ -128,9 +128,13 @@ const DesignTabs = ({ value, onChange, idBase, pending }) => {
         onChange(DISENOS[next].id);
         tabs.current[next]?.focus();
     };
+    const current = DISENOS.find((d) => d.id === value);
     return (
-        <>
-        <p id={`${idBase}-tabs-label`} className="oda-tabs-label">Elegí el diseño</p>
+        <div className="oda-designs">
+        <p id={`${idBase}-tabs-label`} className="oda-tabs-label">
+            Elegí el diseño
+            <span className="oda-tabs-current" aria-hidden="true">: <strong>{current.label}</strong></span>
+        </p>
         <div className="oda-tabs" role="tablist" aria-labelledby={`${idBase}-tabs-label`}>
             {DISENOS.map((d, i) => {
                 const selected = d.id === value;
@@ -151,14 +155,14 @@ const DesignTabs = ({ value, onChange, idBase, pending }) => {
                     >
                         <span className="oda-tab-thumb">
                             <img src={d.thumb.src} alt="" width="96" height="96" loading="lazy" decoding="async" style={{ objectPosition: d.thumb.pos }} />
-                            {d.nuevo && <span className="oda-tab-new" aria-hidden="true">Nuevo</span>}
                         </span>
                         <span className="oda-tab-label">{d.label}{d.nuevo && <span className="oda-sr"> (nuevo)</span>}</span>
+                        {d.nuevo && <span className="oda-tab-new" aria-hidden="true">Nuevo</span>}
                     </button>
                 );
             })}
         </div>
-        </>
+        </div>
     );
 };
 
@@ -239,13 +243,14 @@ const Pintadas = ({ reveal }) => {
                 <p className="oda-price"><strong>{formatPrice(objetosPrices.REMERA_PINTADA)}</strong></p>
             </header>
 
+            <DesignTabs
+                value={disenoId}
+                onChange={selectDiseno}
+                idBase={idBase}
+                pending={auto.running ? nextId : null}
+            />
+
             <div className="oda-media" ref={setMediaRef}>
-                <DesignTabs
-                    value={disenoId}
-                    onChange={selectDiseno}
-                    idBase={idBase}
-                    pending={auto.running ? nextId : null}
-                />
                 <div
                     id={`${idBase}-panel`}
                     role="tabpanel"
