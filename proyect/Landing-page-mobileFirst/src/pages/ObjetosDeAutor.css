@@ -95,16 +95,12 @@
 .oda-input::placeholder { color: var(--oda-muted); opacity: 0.6; }
 .oda-input:focus-visible { outline: 3px solid var(--oda-accent); outline-offset: 2px; }
 .oda-field.has-error .oda-input { border-color: var(--oda-error); }
-/* Selector de diseño: tarjetas con miniatura. Si algún día hay más, se desliza de costado. */
+/* Selector de diseño: grilla de tarjetas con miniatura. Se acomoda en filas, sin scroll: sumar diseños suma filas. */
 .oda-tabs {
     display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(96px, 1fr);
-    gap: 10px;
-    padding: 4px 4px 8px;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-    scrollbar-width: thin;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
+    gap: 16px 12px;
+    padding: 4px;
 }
 
 .oda-tab {
@@ -123,7 +119,6 @@
     line-height: 1.25;
     color: var(--oda-muted);
     cursor: pointer;
-    scroll-snap-align: start;
     transition: color 0.2s ease;
 }
 
@@ -131,7 +126,7 @@
     position: relative;
     display: block;
     width: 100%;
-    aspect-ratio: 1;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     border: 3px solid transparent;
     border-radius: 18px;
