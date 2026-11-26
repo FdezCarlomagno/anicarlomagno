@@ -14,6 +14,8 @@ import floreceRojoVerdePuesta from '../components/imgs/objetos/florece-rojo-verd
 import floreceRojoVerde from '../components/imgs/objetos/florece-rojo-verde.jpg';
 import floreceFucsiaGris from '../components/imgs/objetos/florece-fucsia-gris.jpg';
 import floreceBlancoNegro from '../components/imgs/objetos/florece-blanco-negro.jpg';
+import antifazCelestePuesta from '../components/imgs/objetos/antifaz-celeste-puesta.jpg';
+import antifazCeleste from '../components/imgs/objetos/antifaz-celeste.jpg';
 import estampadaBlanca from '../components/imgs/objetos/estampada-blanca.jpg';
 import estampadaBlancaPuesta from '../components/imgs/objetos/estampada-blanca-puesta.jpg';
 import estampadaGris from '../components/imgs/objetos/estampada-gris.jpg';
@@ -132,6 +134,25 @@ export const DISENOS = [
                     { src: floreceBlancoNegro, width: 1392, height: 1536, alt: 'La remera Frida Florece sobre una mesa de madera: retrato de Frida con turbante en trazo negro entre rosas en escala de grises, con el año 1978 arriba' },
                 ],
             },
+        ],
+    },
+    {
+        id: 'dama-del-sur',
+        label: 'Dama Del Sur',
+        thumb: { src: antifazCelestePuesta, pos: '50% 52%' },
+        nuevo: true,
+        // Por ahora hay una sola paleta con fotos; las demás se piden con "Otra".
+        paletas: [
+            {
+                id: 'celeste-dorado',
+                label: 'Celeste y dorado',
+                swatch: ['#6fb7e6', '#c9a227'],
+                fotos: [
+                    { src: antifazCelestePuesta, width: 905, height: 1600, alt: 'Ani con la remera Dama Del Sur bajo un cielo de sombrillas de colores: mujer de rodete y trenza con antifaz de pan de oro, entre franjas celestes' },
+                    { src: antifazCeleste, width: 1168, height: 1600, alt: 'La remera Dama Del Sur sobre una mesa de madera: retrato en trazo negro de una mujer de rodete con antifaz de pan de oro, entre franjas celestes y blancas' },
+                ],
+            },
+            OTRA_PALETA,
         ],
     },
 ];
