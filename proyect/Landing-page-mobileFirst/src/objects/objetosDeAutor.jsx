@@ -137,8 +137,8 @@ export const DISENOS = [
         ],
     },
     {
-        id: 'antifaz-de-oro',
-        label: 'Antifaz de Oro',
+        id: 'dama-del-sur',
+        label: 'Dama Del Sur',
         thumb: { src: antifazCelestePuesta, pos: '50% 52%' },
         nuevo: true,
         // Por ahora hay una sola paleta con fotos; las demás se piden con "Otra".
@@ -148,8 +148,8 @@ export const DISENOS = [
                 label: 'Celeste y dorado',
                 swatch: ['#6fb7e6', '#c9a227'],
                 fotos: [
-                    { src: antifazCelestePuesta, width: 905, height: 1600, alt: 'Ani con la remera Antifaz de Oro bajo un cielo de sombrillas de colores: mujer de rodete y trenza con antifaz de pan de oro, entre franjas celestes' },
-                    { src: antifazCeleste, width: 1168, height: 1600, alt: 'La remera Antifaz de Oro sobre una mesa de madera: retrato en trazo negro de una mujer de rodete con antifaz de pan de oro, entre franjas celestes y blancas' },
+                    { src: antifazCelestePuesta, width: 905, height: 1600, alt: 'Ani con la remera Dama Del Sur bajo un cielo de sombrillas de colores: mujer de rodete y trenza con antifaz de pan de oro, entre franjas celestes' },
+                    { src: antifazCeleste, width: 1168, height: 1600, alt: 'La remera Dama Del Sur sobre una mesa de madera: retrato en trazo negro de una mujer de rodete con antifaz de pan de oro, entre franjas celestes y blancas' },
                 ],
             },
             OTRA_PALETA,
