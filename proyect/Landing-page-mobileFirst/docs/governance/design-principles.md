@@ -24,3 +24,9 @@ Apple's restraint, an artist's warmth. When two principles conflict, the lower n
 Decorative gradients/glows; multiple accent colors; shadows on every card; centered-everything hero with generic stats;
 animated entrance on every element; icon-in-circle feature grids; all-caps eyebrow labels; "01/02/03" numbering on non-sequences;
 placeholder lorem/stock imagery; disabled zoom; text baked into images.
+
+## Patterns
+
+- **Option pickers with photos** (designs, colorways, covers): never a horizontal scroller. Wrap into rows. Phone: one row of round
+  60 px thumbnails + the chosen name in the label above. 640 px and up: a full-width row of cards (thumb + name) above the content it
+  controls. Beyond ~12 options use a dropdown or search. Reference: DL-025, `DesignTabs` in `src/pages/ObjetosDeAutor.jsx`.
