@@ -11,7 +11,7 @@ const disenosAgenda = [
     { src: diseno2, title: 'REINA MARIPOSA', isNew: true },
     { src: diseno3, title: 'FRIDA DORADA', isNew: true },
     { src: diseno4, title: 'DULCE ESPLENDOR', isNew: true },
-    { src: diseno5, title: 'DISEÑO NUEVO 5', isNew: true },
+    { src: diseno5, title: 'MATERA FLORAL', isNew: true },
 ];
 
 export default disenosAgenda;
