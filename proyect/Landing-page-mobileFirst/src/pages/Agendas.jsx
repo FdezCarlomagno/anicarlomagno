@@ -2,6 +2,7 @@
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import PaintingSlider from '../components/paintingsSlider.jsx';
+import disenosAgenda from '../objects/disenosAgenda.jsx';
 import intAgendas from '../objects/intAgendas.jsx';
 import { agendaPrices } from '../components/config/AgendaPrices.js';
 import a1 from '../components/imgs/agenda1.jpg';
@@ -14,7 +15,16 @@ import a7 from '../components/imgs/agenda7.jpg';
 import a8 from '../components/imgs/agenda8.jpg';
 import './Agendas.css';
 
+const NEW_COVERS = [
+    { src: disenosAgenda[0].src, width: 1092, height: 1440, isNew: true },
+    { src: disenosAgenda[1].src, width: 988, height: 1591, isNew: true },
+    { src: disenosAgenda[2].src, width: 900, height: 1600, isNew: true },
+    { src: disenosAgenda[3].src, width: 1254, height: 1254, isNew: true },
+    { src: disenosAgenda[4].src, width: 1254, height: 1254, isNew: true },
+];
+
 const COVERS = [
+    ...NEW_COVERS,
     { src: a1, width: 720, height: 1280 },
     { src: a2, width: 720, height: 1280 },
     { src: a3, width: 720, height: 1280 },
@@ -157,6 +167,7 @@ const Agendas = () => {
                                     loading="lazy"
                                     decoding="async"
                                 />
+                                {c.isNew && <span className="ag-cover-new">Nuevo</span>}
                                 <span className="ag-cover-tag" aria-hidden="true">Armar mi tapa →</span>
                             </Link>
                         </li>

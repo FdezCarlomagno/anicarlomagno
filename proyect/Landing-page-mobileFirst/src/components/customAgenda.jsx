@@ -3,7 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { agendaPrices } from './config/AgendaPrices';
-import cuadros from '../objects/newPaintings.jsx';
+import obras from '../objects/newPaintings.jsx';
+import disenosAgenda from '../objects/disenosAgenda.jsx';
 import cuadernoA41 from './imgs/cuadernoA4/cuadernoA4-1.jpeg';
 import cuadernoA42 from './imgs/cuadernoA4/cuadernoA4-2.jpeg';
 import cuadernoA43 from './imgs/cuadernoA4/cuadernoA4-3.jpeg';
@@ -12,6 +13,9 @@ import cuadernoA45 from './imgs/cuadernoA4/cuadernoA4-5.jpeg';
 import cuadernoA46 from './imgs/cuadernoA4/cuadernoA4-6.jpeg';
 import cuadernoA47 from './imgs/cuadernoA4/cuadernoA4-7.jpeg';
 import './CustomAgenda.css';
+
+// Los diseños de agenda van primero, con badge "Nuevo"; después el resto de las obras.
+const cuadros = [...disenosAgenda, ...obras];
 
 const EASE = [0.22, 1, 0.36, 1];
 const DRAFT_KEY = 'ani-agenda-draft';
@@ -489,6 +493,7 @@ const CustomAgenda = () => {
                                                                 <span className="ca-cover-mat">
                                                                     <img src={c.src} alt={c.title} loading="lazy" decoding="async" />
                                                                 </span>
+                                                                {c.isNew && <span className="ca-cover-new">Nuevo</span>}
                                                                 <span className="ca-cover-name">{c.title}</span>
                                                                 <span className="ca-cover-check"><Check /></span>
                                                             </label>
