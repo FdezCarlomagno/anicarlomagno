@@ -28,8 +28,10 @@ import cuadro32 from '../pages/pagesStyles/paintingsImgs/Kiara.jpeg'
 import cuadro33 from '../pages/pagesStyles/paintingsImgs/La-dama-argentina.jpeg'
 import cuadro34 from '../pages/pagesStyles/paintingsImgs/Primavera.jpeg'
 
+import cuadro35 from '../pages/pagesStyles/paintingsImgs/Frida-pop.jpg'
 
 const paintings = [
+    { src: cuadro35, name: 'Frida Pop', price: `$${4635}`, offer: false, description: 'Cuadro en acrílico sobre bastidor de madera. Fondo con manchas en turquesa y dorado.', size: '80x50', sold: false },
     { src: cuadro28, name: 'Dama de Bouquet', price: `$${4635}`, offer: false, description: 'Cuadro en acrílico sobre bastidor de madera.', size: '80x60', sold: true },
     { src: cuadro29, name: 'Diosa Floral', price: `$${4635}`, offer: false, description: 'Cuadro en acrílico sobre bastidor de madera.', size: '80x60', sold: false },
     { src: cuadro30, name: 'Floralia', price: `$${4635}`, offer: false, description: 'Cuadro en acrílico sobre bastidor de madera.', size: '60x60', sold: true },
