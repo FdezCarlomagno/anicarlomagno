@@ -219,10 +219,24 @@
     transition: border-color 0.2s ease, transform 0.3s var(--ca-ease), box-shadow 0.3s ease;
 }
 
+/* El badge "Nuevo" va debajo de la obra, no encima: no se superpone al arte */
 /* La obra se ve completa: contain, nunca cover */
 .ca-cover-mat img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: 6px; box-shadow: 0 6px 16px rgba(40, 15, 80, 0.22); }
 
 .ca-cover-name { padding: 0 4px; font-size: 13px; font-weight: 600; line-height: 1.3; color: var(--ca-muted); overflow-wrap: anywhere; }
+
+.ca-cover-new {
+    justify-self: start;
+    margin: 0 4px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #14633b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
 
 .ca-cover-check {
     position: absolute;
